@@ -5419,20 +5419,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-config-prettier@npm:10.1.9":
-  version: 10.1.9
-  resolution: "eslint-config-prettier@npm:10.1.9"
+"eslint-config-prettier@npm:10.2.0":
+  version: 10.2.0
+  resolution: "eslint-config-prettier@npm:10.2.0"
   peerDependencies:
     eslint: ">=7.0.0"
   bin:
     eslint-config-prettier: bin/cli.js
-  checksum: 10c0/e0dc423810f9877f0b72805ba4e166dc11ff801ee1a5d70f20e973aa3279abcfbffa242c248ce63f04e49a4b543aa6849d2f330bb6961b0b745f6a4c7eeaa30c
+  checksum: 10c0/5b440e6e639e9df10e766696091a2427f665b533ec1d44702c4a3ef8b19d633a82a0e313689fab65893b7d172559435d38f55f39a457d6ddb0bc28516d0b530f
   languageName: node
   linkType: hard
 
-"eslint-plugin-jest@npm:29.17.2":
-  version: 29.17.2
-  resolution: "eslint-plugin-jest@npm:29.17.2"
+"eslint-plugin-jest@npm:29.17.4":
+  version: 29.17.4
+  resolution: "eslint-plugin-jest@npm:29.17.4"
   dependencies:
     "@typescript-eslint/utils": "npm:^8.0.0"
   peerDependencies:
@@ -5447,7 +5447,7 @@ __metadata:
       optional: true
     typescript:
       optional: true
-  checksum: 10c0/24c13ab2a38c717c5bf16355e2a275ae9a58137c3584b44609ade395aa0ba94119193e891a0fe694c3d3ab22cde741d442f1f55704eba0f9e36b18f2bee03803
+  checksum: 10c0/028b390010741abf03c07da2ded5ec3e8cc7bf30050020db7c9fba066d3f77bb9bca9e02ad758fca6db126ae33dba353a0d6959c1cbcda909a14b3a87626916b
   languageName: node
   linkType: hard
 
@@ -9264,8 +9264,8 @@ __metadata:
     "@types/react-dom": "npm:19.3.0"
     babel-jest: "npm:30.5.2"
     eslint: "npm:10.16.0"
-    eslint-config-prettier: "npm:10.1.9"
-    eslint-plugin-jest: "npm:29.17.2"
+    eslint-config-prettier: "npm:10.2.0"
+    eslint-plugin-jest: "npm:29.17.4"
     eslint-plugin-prettier: "npm:5.5.7"
     eslint-plugin-react: "npm:7.37.5"
     eslint-plugin-react-hooks: "npm:7.1.1"
